@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Первый танец — свадебное приглашение</title><link rel="stylesheet" href="./styles.css"></head>
+<body>
+<main class="first-dance" data-template-required-blocks="hero-kicker,hero-title,hero-names,hero-date,wedding-date,invitation-heading,invitation-text,timeline-section-title,timeline,venue-name,venue-address,dress-code-title,dress-code-text,rsvp-title,footer-title">
+<section class="fd-cover" aria-labelledby="fd-title">
+    <div class="fd-copy">
+        <div class="fd-kicker-row"><p class="fd-kicker js-edit-textarea" data-block-id="hero-kicker">Приглашение
+на свадьбу</p><span aria-hidden="true"></span></div>
+        <h1 id="fd-title" class="fd-title js-edit-textarea" data-block-id="hero-title">Первый
+танец</h1>
+    </div>
+    <div class="fd-record-stage">
+        <div class="fd-record">
+            <button class="fd-record-trigger" type="button" aria-label="Включить музыку" aria-pressed="false"></button>
+            <div class="fd-record-spin">
+                <img class="fd-vinyl" src="./assets/vinyl.png" width="1254" height="1254" alt="Чёрная виниловая пластинка с тонкими бороздками" fetchpriority="high" decoding="async">
+                <h2 class="fd-record-names js-edit-textarea" data-block-id="hero-names">Анастасия • Константин</h2>
+            </div>
+            <div class="fd-label">
+                <span class="fd-spindle" aria-hidden="true"></span>
+                <time class="fd-record-date" datetime="2027-06-12" data-fd-edit-date>12.06.2027</time>
+                <time class="js-edit-date" data-block-id="hero-date" datetime="2027-06-12" hidden>12 июня 2027</time>
+                <span data-block-id="wedding-date" hidden>2027-06-12</span>
+            </div>
+        </div>
+    </div>
+    <button class="fd-motion" type="button" aria-label="Включить музыку" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fd-pause-icon" d="M8 5v14M16 5v14"/><path class="fd-play-icon" d="M8 5l11 7-11 7Z"/></svg></button>
+    <audio class="fd-audio" preload="none" loop src="./assets/lovely-piano-song.mp3"></audio>
+    <p class="fd-audio-status" role="status" aria-live="polite">Нажмите на диск</p>
+</section>
+<section class="fd-intro" aria-labelledby="fd-intro-title">
+    <div class="fd-intro-copy"><span class="fd-rule" aria-hidden="true"></span><h2 id="fd-intro-title" class="fd-small-title js-edit-textarea" data-block-id="invitation-heading">Дорогие
+наши!</h2><p class="js-edit-textarea" data-block-id="invitation-text">Приходите
+танцевать
+с нами.</p></div>
+    <img src="./assets/dancing-feet.png" width="1122" height="1402" alt="Туфли жениха и невесты на танцполе" loading="lazy" decoding="async">
+</section>
+<div class="fd-evening">
+<section class="fd-program" aria-labelledby="fd-program-title">
+    <span class="fd-corner" aria-hidden="true"></span>
+    <h2 id="fd-program-title" class="fd-section-title js-edit-textarea" data-block-id="timeline-section-title">Программа
+вечера</h2>
+    <div class="timeline fd-timeline" data-block-id="timeline">
+        <div class="timeline-item" data-timeline-index="0"><time class="timeline-time js-edit-time" data-block-id="timeline-0-time">16:00</time><h3 class="timeline-title js-edit-title" data-block-id="timeline-0-title">Сбор гостей</h3></div>
+        <div class="timeline-item" data-timeline-index="1"><time class="timeline-time js-edit-time" data-block-id="timeline-1-time">16:30</time><h3 class="timeline-title js-edit-title" data-block-id="timeline-1-title">Церемония</h3></div>
+        <div class="timeline-item" data-timeline-index="2"><time class="timeline-time js-edit-time" data-block-id="timeline-2-time">17:00</time><h3 class="timeline-title js-edit-title" data-block-id="timeline-2-title">Ужин</h3></div>
+        <div class="timeline-item" data-timeline-index="3"><time class="timeline-time js-edit-time" data-block-id="timeline-3-time">21:00</time><h3 class="timeline-title js-edit-title" data-block-id="timeline-3-title">Первый танец</h3></div>
+    </div>
+</section>
+<div class="fd-details">
+<section class="fd-venue" aria-labelledby="fd-venue-title">
+    <div class="fd-venue-frame"><img src="./assets/hall.png" width="1024" height="1536" alt="Светлый зал с высокими арочными окнами и паркетом" loading="lazy" decoding="async"></div>
+    <div class="fd-venue-copy"><h2 id="fd-venue-title" class="fd-small-title js-edit-textarea" data-block-id="venue-heading">Место
+встречи</h2><h3 class="fd-venue-name js-edit-textarea" data-block-id="venue-name">Ресторан «Green House»</h3><p class="fd-venue-address js-edit-textarea" data-block-id="venue-address">г. Тюмень, ул. Николая Фёдорова, 9</p><a class="fd-route" data-fd-route href="https://yandex.ru/maps/?text=Green%20House%20Тюмень%20Николая%20Фёдорова%209" target="_blank" rel="noopener noreferrer"><span>Построить маршрут</span><span aria-hidden="true">→</span></a></div>
+</section>
+<section class="fd-dress" aria-labelledby="fd-dress-title"><h2 id="fd-dress-title" class="fd-small-title js-edit-title" data-block-id="dress-code-title">Дресс-код</h2><p class="fd-dress-text js-edit-textarea" data-block-id="dress-code-text">Поддержите палитру нашего вечера.</p><ul class="fd-palette" aria-label="Палитра дресс-кода"><li><span class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-0" style="background-color:#101010" aria-label="Чёрный"></span></li><li><span class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-1" style="background-color:#444444" aria-label="Графитовый"></span></li><li><span class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-2" style="background-color:#94928c" aria-label="Серый"></span></li><li><span class="js-edit-color" data-color-block="true" data-block-id="dress-code-color-3" style="background-color:#d6d2c9" aria-label="Светло-серый"></span></li></ul></section>
+</div>
+</div>
+<div class="fd-reply-finale">
+<section class="fd-rsvp" id="rsvp" aria-labelledby="fd-rsvp-title"><h2 id="fd-rsvp-title" class="fd-section-title js-edit-textarea" data-block-id="rsvp-title">Вы
+с нами?</h2>
+<form id="rsvpForm" class="fd-form">
+    <fieldset><legend class="fd-sr-only">Сможете ли вы присутствовать?</legend><label class="fd-radio"><input type="radio" name="attendance" value="yes" required><span class="js-edit-title" data-block-id="rsvp-option-0-label">Да, приду</span></label><label class="fd-radio"><input type="radio" name="attendance" value="no"><span class="js-edit-title" data-block-id="rsvp-option-1-label">Не смогу</span></label></fieldset>
+    <label for="guestName" class="js-edit-title" data-block-id="rsvp-name-label">Имя и фамилия</label><input id="guestName" name="name" autocomplete="name" required maxlength="150">
+    <div class="fd-attending-fields">
+        <label for="fdGuests" class="js-edit-title" data-block-id="rsvp-guests-label">Количество гостей, включая вас</label>
+        <select id="fdGuests" name="guests"><option value="">Выберите количество</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6+">6 и больше</option></select>
+        <label for="fdDrinks" class="js-edit-title" data-block-id="rsvp-drinks-label">Что будете пить?</label>
+        <select id="fdDrinks" name="drinks"><option value="">Выберите напиток</option><option>Шампанское</option><option>Вино</option><option>Крепкие напитки</option><option>Безалкогольные напитки</option></select>
+        <label for="fdFood" class="js-edit-title" data-block-id="rsvp-food-label">Пожелания по меню и аллергии</label>
+        <textarea id="fdFood" name="food_preference" rows="2" maxlength="500"></textarea>
+        <label for="fdTransfer" class="js-edit-title" data-block-id="rsvp-transfer-label">Нужен ли вам трансфер?</label>
+        <select id="fdTransfer" name="transfer"><option value="">Выберите ответ</option><option value="yes">Да, нужен</option><option value="no">Нет, доберусь самостоятельно</option></select>
+    </div>
+    <label for="fdComment" class="js-edit-title" data-block-id="rsvp-comment-label">Хотите что-нибудь добавить?</label>
+    <textarea id="fdComment" name="comment" rows="3" maxlength="500"></textarea>
+    <button class="fd-confirm" type="submit"><span class="js-edit-title" data-block-id="rsvp-submit-label">Подтвердить</span></button>
+</form><p id="formMessage" role="status" aria-live="polite"></p><p id="rsvp-error" role="alert"></p></section>
+<footer class="fd-finale" aria-labelledby="fd-footer-title"><img class="fd-dancing-couple" src="./assets/dancing-couple.png" width="1024" height="1536" alt="Жених и невеста кружатся в танце на паркете" loading="lazy" decoding="async"><svg class="fd-finale-top" viewBox="0 0 500 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H500V10C330 100 160 100 0 100Z"/></svg><svg class="fd-grooves" viewBox="0 0 500 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 190Q100 80 540 10M-40 198Q100 88 540 18M-40 206Q100 96 540 26M-40 214Q100 104 540 34M-40 222Q100 112 540 42M-40 230Q100 120 540 50M-40 238Q100 128 540 58M-40 246Q100 136 540 66M-40 254Q100 144 540 74M-40 262Q100 152 540 82M-40 270Q100 160 540 90M-40 278Q100 168 540 98"/></svg><div class="fd-signoff"><span aria-hidden="true"></span><h2 id="fd-footer-title" class="js-edit-title" data-block-id="footer-title">До встречи на танцполе</h2><span aria-hidden="true"></span></div></footer>
+</div>
+</main>
+<script src="./template-bindings.js"></script><script src="./preview.js"></script><script src="./demo.js"></script>
+</body></html>
