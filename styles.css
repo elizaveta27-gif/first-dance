@@ -1,4 +1,4 @@
-@font-face { font-family: 'First Dance Heavy'; src: url('./assets/NotoSans-Black.ttf') format('truetype'); font-weight: 900; font-display: swap; }
+@font-face { font-family: 'First Dance Heavy'; src: url('./assets/NotoSans-Black.woff2') format('woff2'); font-weight: 900; font-display: swap; }
 body:has(.first-dance) { margin: 0; background: #eeeae2; padding-top: 0 !important; }
 .first-dance { --fd-paper: #eeeae2; --fd-black: #080808; position: relative; isolation: isolate; overflow: clip; color: var(--fd-black); background: var(--fd-paper) url('./assets/paper.svg'); font-family: Arial, sans-serif; }
 .first-dance *, .first-dance *::before, .first-dance *::after { box-sizing: border-box; }
